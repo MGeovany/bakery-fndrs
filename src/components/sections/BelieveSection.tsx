@@ -72,7 +72,7 @@ export const BelieveSection: React.FC = () => {
                 <Image
                   src="/eclair.png"
                   className="w-full rounded-xl shadow-lg"
-                  alt="Delicioso Éclair francés - L'art du Pain"
+                  alt="Delicioso Éclair francés - BKRY"
                   width={500}
                   height={400}
                   style={{ objectFit: "cover" }}

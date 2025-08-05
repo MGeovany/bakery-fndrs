@@ -134,7 +134,7 @@ export const Header: React.FC = () => {
       label: "NOSOTROS",
       href: "/nosotros",
       dropdown: {
-        title: "CONOCE L'ART DU PAIN",
+        title: "CONOCE BKRY",
         sections: [
           {
             title: "NUESTRA HISTORIA",
@@ -363,8 +363,8 @@ export const Header: React.FC = () => {
 
             {/* Logo - Always centered */}
             <div className="absolute left-1/2 -translate-x-1/2 transform">
-              <h1 className="text-center font-serif text-lg text-blue-700 italic sm:text-xl lg:text-2xl">
-                L&apos;art du Pain
+              <h1 className="font-gloock text-center text-lg font-extrabold text-blue-700 sm:text-xl lg:text-2xl">
+                BKRY
               </h1>
               <p className="text-center text-xs text-blue-600 sm:text-sm">
                 PANADERÍA FRANCESA

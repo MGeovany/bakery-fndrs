@@ -12,7 +12,7 @@ interface HeroContent {
 
 const heroContents: HeroContent[] = [
   {
-    image: "/best-option.png",
+    image: "/best-option.jpg",
     title: "Lo artesanal",
     subtitle: "es lo nuestro",
     description:
@@ -20,7 +20,7 @@ const heroContents: HeroContent[] = [
     buttonText: "Ver Productos",
   },
   {
-    image: "/cafe.png",
+    image: "/cafe.jpg",
     title: "Café premium",
     subtitle: "cada mañana",
     description:
@@ -28,7 +28,7 @@ const heroContents: HeroContent[] = [
     buttonText: "Descubrir Café",
   },
   {
-    image: "/cheesecake.png",
+    image: "/kaki.jpg",
     title: "Postres únicos",
     subtitle: "tradición francesa",
     description:
@@ -79,10 +79,10 @@ export const HeroSection: React.FC = () => {
   }, [currentIndex]);
 
   const currentContent = heroContents[currentIndex] ?? heroContents[0];
-  
+
   // Type safety check - this should never happen given our array structure
   if (!currentContent) {
-    throw new Error('No hero content available');
+    throw new Error("No hero content available");
   }
 
   return (
@@ -103,7 +103,7 @@ export const HeroSection: React.FC = () => {
                   <Image
                     src={currentContent.image}
                     className="w-full max-w-sm rounded-xl border border-blue-600 object-cover sm:max-w-md md:h-[35rem] lg:max-w-lg"
-                    alt={`${currentContent.title} - L'art du Pain`}
+                    alt={`${currentContent.title} - BKRY`}
                     width={500}
                     height={500}
                     priority

@@ -4,27 +4,26 @@ import { type Metadata } from "next";
 import { Geist, Outfit, Gloock } from "next/font/google";
 
 export const metadata: Metadata = {
-  title:
-    "L'art du Pain - Panadería Francesa en Honduras | Lo artesanal es lo nuestro",
+  title: "BKRY - Panadería Francesa en Honduras | Lo artesanal es lo nuestro",
   description:
-    "L'art du Pain - Panadería francesa artesanal en San Pedro Sula, Honduras desde 2014. Lo artesanal es lo nuestro. Descubre nuestros panes, pasteles y dulces hechos con amor y tradición francesa.",
+    "BKRY - Panadería francesa artesanal en San Pedro Sula, Honduras desde 2014. Lo artesanal es lo nuestro. Descubre nuestros panes, pasteles y dulces hechos con amor y tradición francesa.",
   keywords: [
     "panadería francesa",
     "pan artesanal",
     "pasteles",
     "dulces",
-    "L'art du Pain",
+    "BKRY",
     "panadería artesanal",
     "San Pedro Sula",
     "Honduras",
     "panadería Honduras",
   ],
-  authors: [{ name: "L'art du Pain" }],
-  creator: "L'art du Pain",
-  publisher: "L'art du Pain",
+  authors: [{ name: "BKRY" }],
+  creator: "BKRY",
+  publisher: "BKRY",
   icons: [{ rel: "icon", url: "/favicon.ico" }],
   openGraph: {
-    title: "L'art du Pain - Panadería Francesa en Honduras",
+    title: "BKRY - Panadería Francesa en Honduras",
     description:
       "Lo artesanal es lo nuestro desde 2014. Panadería francesa con tradición y calidad en San Pedro Sula, Honduras.",
     type: "website",
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "L'art du Pain - Panadería Francesa en Honduras",
+    title: "BKRY - Panadería Francesa en Honduras",
     description:
       "Lo artesanal es lo nuestro desde 2014 - San Pedro Sula, Honduras",
   },

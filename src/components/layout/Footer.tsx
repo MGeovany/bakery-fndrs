@@ -307,7 +307,7 @@ export const Footer: React.FC = () => {
           ref={bottomFooterRef}
           className="mt-6 flex flex-col items-center justify-between space-y-3 text-xs text-blue-800 sm:mt-8 sm:space-y-4 sm:text-sm lg:flex-row lg:space-y-0"
         >
-          <p className="font-outfit">© L&apos;art du Pain 2025</p>
+          <p className="font-outfit">© BKRY 2025</p>
           <div className="flex flex-wrap justify-center space-x-4 sm:space-x-6">
             <a
               href="/terminos"
